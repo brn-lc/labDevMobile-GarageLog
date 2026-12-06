@@ -22,12 +22,26 @@ Proprietários de veículos — especialmente entusiastas e mecânicos de fim de
   - Card de resumo exibindo o **Total investido** (`R$`) e a quantidade de serviços registrados.
   - Timeline (`ListView`) ordenada da manutenção mais recente para a mais antiga.
   - Botão flutuante (`FloatingActionButton`) para adicionar um novo registro.
+
+<div align="center">
+<img src="screenshots/tela1.png" alt="Tela 1 – Dashboard (Home)" width="300" align="center"/>
+</div>
+
 - **Tela 2 – Formulário de Serviço (Create / Update):**
   - Campos para **Nome do serviço**, **Categoria** (`DropdownButtonFormField`), **Data** (`DatePicker` em `pt_BR`), **Km atual**, **Custo (R$)** e **Observações**.
   - Validações de formulário e suporte tanto para criação quanto para edição.
+
+<div align="center">
+<img src="screenshots/tela2.png" alt="Tela 2 – Formulário de Serviço (Create / Update)" width="300" align="center"/>
+</div>
+
 - **Tela 3 – Detalhes da Manutenção (Read / Delete):**
   - Visualização completa dos dados cadastrados.
   - Ações na `AppBar` com ícone de lápis (**Editar**) e ícone de lixeira (**Excluir** com diálogo de confirmação).
+
+<div align="center">
+<img src="screenshots/tela3.png" alt="Tela 3 – Detalhes da Manutenção (Read / Delete)" width="300" align="center"/>
+</div>
 
 ---
 

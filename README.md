@@ -3,7 +3,7 @@
 Diário de bordo digital e offline desenvolvido em **Flutter** para registrar, organizar e consultar o histórico de manutenções automotivas.
 
 **Instituição:** Fatec Jacareí – Programação para Dispositivos Móveis II (5º DSM – 2026/2)  
-**Professor:** Francisco de Moura  
+**Professor:** Arley Ferreira de Souza 
 **Membros:** Breno de Luca Boff e Pedro Henrique Prado
 
 ---
